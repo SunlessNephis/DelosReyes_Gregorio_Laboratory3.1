@@ -82,6 +82,11 @@
             android:textColorHint="#000000"
             android:inputType="phone"/>
 
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:endIconMode="password_toggle"
+            app:hintEnabled="false">
         <EditText
             android:id="@+id/edtPassword"
             android:layout_width="300dp"
@@ -94,7 +99,13 @@
             android:textColor="#000000"
             android:textColorHint="#000000"
             android:inputType="textPassword"/>
+        </com.google.android.material.textfield.TextInputLayout>
 
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:endIconMode="password_toggle"
+            app:hintEnabled="false">
         <EditText
             android:id="@+id/edtConfirmPassword"
             android:layout_width="300dp"
@@ -107,6 +118,7 @@
             android:textColor="#000000"
             android:textColorHint="#000000"
             android:inputType="textPassword"/>
+        </com.google.android.material.textfield.TextInputLayout>
 
         <Button
             android:id="@+id/btnRegister"

@@ -68,7 +68,7 @@
             app:cornerRadius="10dp"
             android:textAlignment="center"
             android:textColor="#FFFFFF" />
-
+~
         <Button
             android:id="@+id/btnHome"
             android:layout_width="310dp"

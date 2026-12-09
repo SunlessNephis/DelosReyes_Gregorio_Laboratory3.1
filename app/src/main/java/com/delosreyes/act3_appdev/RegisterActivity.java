@@ -5,6 +5,7 @@ import android.os.Bundle;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Toast;
+import android.content.SharedPreferences;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -41,11 +42,28 @@ public class RegisterActivity extends AppCompatActivity {
                 Toast.makeText(this, "Check all fields", Toast.LENGTH_SHORT).show();
                 return;
             }
+            SharedPreferences preferences =
+                    getSharedPreferences("UserAccount", MODE_PRIVATE);
+
+            SharedPreferences.Editor editor = preferences.edit();
+
+            editor.putString("name", name);
+            editor.putString("address", address);
+            editor.putString("email", email);
+            editor.putString("contact", contact);
+            editor.putString("password", password);
+
+            editor.apply();
+
             Bundle b = new Bundle();
-            b.putString("name", name); b.putString("address", address);
-            b.putString("email", email); b.putString("contact", contact);
+            b.putString("name", name);
+            b.putString("address", address);
+            b.putString("email", email);
+            b.putString("contact", contact);
+
             Intent i = new Intent(this, ProfileActivity.class);
-            i.putExtras(b); startActivity(i);
+            i.putExtras(b);
+            startActivity(i);
         });
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {

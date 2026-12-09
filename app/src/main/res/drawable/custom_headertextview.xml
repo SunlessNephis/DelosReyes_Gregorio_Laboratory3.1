@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://android.com"
+    android:shape="rectangle">
+
+    <solid android:color="#000000" />
+
+    <!-- Optional: Add rounded corners (set to 0dp for sharp rectangle) -->
+    <corners android:radius="10dp" />
+
+    <padding
+        android:top="15dp"
+        android:bottom="15dp" />
+</shape>
